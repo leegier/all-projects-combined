@@ -51,10 +51,10 @@ export function installTouch(game, host) {
   btn('Duck', 'mid play', { right: '98px', bottom: '124px' }, toggle('KeyC'));
   btn('Wait', 'sm play', { left: '14px', top: '84px' }, hold('KeyT'));
   // top row
-  btn('Log', 'sm', { right: '14px', top: '14px' }, tap('KeyJ'));
-  btn('Map', 'sm play', { right: '68px', top: '14px' }, tap('KeyM'));
-  btn('II', 'sm', { right: '122px', top: '14px' }, tap('Escape'));
-  btn('Skip', 'sm', { right: '176px', top: '14px' }, tap('Backspace'));
+  btn('Skip', 'sm', { left: 'calc(50% - 119px)', top: '10px' }, tap('Backspace'));      // top centre: clear of the clock / objective (left) and the cash display (right)
+  btn('II', 'sm', { left: 'calc(50% - 63px)', top: '10px' }, tap('Escape'));
+  btn('Map', 'sm play', { left: 'calc(50% - 7px)', top: '10px' }, tap('KeyM'));
+  btn('Log', 'sm', { left: 'calc(50% + 49px)', top: '10px' }, tap('KeyJ'));
 
   // thumb stick
   let sId = null, sx = 0, sy = 0;
@@ -86,10 +86,13 @@ export function installTouch(game, host) {
   };
   window.addEventListener('pointerdown', () => { goFull(); }, { once: true, capture: true });
 
+  ui.el('u-mini').classList.add('off');                          // the minimap sits under the action buttons: off until the Map button is tapped
+  let hinted = false;
   // show the controls only while they make sense
   setInterval(() => {
     const m = game.mode, playing = m === 'play', talk = m === 'dialogue';
     const menus = ui.panelOpen || ui.shopOpen || ui.docOpen;
+    if (playing && !hinted) { hinted = true; ui.toast('Left thumb: move   Right thumb: look   E: use / talk   Log: journal', 'good'); }
     root.style.display = (playing || talk || m === 'cine' || m === 'paused') ? 'block' : 'none';
     root.classList.toggle('off', !playing || menus);
     root.classList.toggle('menu', talk || m === 'paused' || m === 'cine');

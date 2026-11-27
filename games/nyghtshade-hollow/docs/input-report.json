@@ -1,5 +1,5 @@
 {
- "when": "2026-11-18T05:17:10.076Z",
+ "when": "2026-11-27T06:31:55.122Z",
  "results": [
   {
    "name": "desktop: no touch overlay, input.touch is false",
@@ -64,12 +64,12 @@
   {
    "name": "phone: dragging right turns the camera",
    "ok": true,
-   "detail": "yaw 0.00 -> -0.40"
+   "detail": "yaw 0.00 -> -0.35"
   },
   {
    "name": "phone: Run button makes the player faster",
    "ok": true,
-   "detail": "walk 2.44 m/s, run 4.48 m/s"
+   "detail": "walk 2.42 m/s, run 4.48 m/s"
   },
   {
    "name": "phone: a short tap on a button is seen even when no frame renders during the tap (Log opens the journal)",
