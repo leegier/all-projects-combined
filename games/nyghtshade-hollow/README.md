@@ -65,6 +65,10 @@ or `?chars=/folder/` (another character folder).
 | **Cinematics** | Exterior night establishing shot → C-Block dolly → waking in the cell (eyelids/blur) → arrest cut → font reveal → golden-hour ending under the oak with a piano motif. |
 | **Save / load** | `localStorage` slot (Esc → Save, *Continue* on the title screen). |
 
+### Phones and tablets (landscape)
+
+On a touch device (or with `?touch` in the address) the game shows touch controls and starts on low quality: a **thumb stick** (left half of the screen), **drag to look** (right side), and buttons **E** (hold to use / talk), **▶** (advance dialogue), **Run** and **Duck** (toggles), **Wait** (hold: fast-forward the prison clock while it is safe), and a top row **Skip · II (pause) · Map · Log (journal)**. The minimap starts hidden on phones (the Map button shows it). `?touch=off` turns the layer off. It lives in `src/core/touch.js` and only feeds the same input object the keyboard does; `tests/input.mjs` checks the keyboard and an emulated phone (stick, look, run, journal, pause). **Not yet tried on a real phone.**
+
 ### The golden path (what the bot plays)
 
 `wake → stand for count → pick up smokes → talk to a day-room inmate → drink → hold T until CHOW → walk the sally
@@ -119,6 +123,7 @@ Everything is built at start-up from code; the page is ~0.93 MB minified.
 |---|---|---|
 | Unit (Node, 31 tests) | `npm run test:unit` | routine clock/doors/PA, economy, reputation, survival, alert, inventory, dialogue graph integrity (no dead ends, no orphans, every `fx`/`cond` handled), **rig bone mapping** (MetaHuman / Mixamo / Rigify / VRM / VRoid names) |
 | Bot routes (headless Chromium) | `npm run test:bot` | **shim**, **keycard**, **bribe** golden paths (39 checks each) and the **alarm** failure path (26 checks) |
+| Input (Chromium, 18 checks) | `npm run test:input` | real keyboard on a desktop page; touch stick, drag-to-look, buttons and short taps on an emulated phone |
 | Integration (Chromium, 14 tests) | `npm run test:integration` | save/load round trip, nav-graph connectivity, door policy per slot, restricted-area rules, **determinism** (two runs of a route end in the identical state) |
 
 | Characters (Chromium, 56 checks) | `npm run test:characters` | glTF loader, bone mapping, orientation, A/T-pose re-hang, every pose, **feet on the floor while walking**, LOD, fallbacks (off / no manifest / broken files), crowd with library characters, determinism with glTF bodies |

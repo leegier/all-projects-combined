@@ -34,16 +34,16 @@ export const shots = [
     notes: 'First-person style wake-up in C-107: eyelid opens under the bunk, focus drifts out to the bars. Text: none (first 48 frames are text-free); the PA crackle sits under it.',
   },
   {
-    id: 'A0-02-tally', dur: 64 / 24, stage: stageHall({ hour: 5.95, released: false }),
-    cam: cam([{ p: [1.35, 1.55, -8.6], l: [0.125, 1.55, -8.6], lens: 50 }, { p: [0.95, 1.55, -8.6], l: [0.125, 1.55, -8.6], lens: 50 }]),
-    fx: { ...look('dawn', { ev: 1.0 }), dof: { focus: 1.0, fstop: 2 } },
-    notes: 'Macro push on the tally marks on the cell wall. Text can sit lower third.',
+    id: 'A0-02-low-bars', dur: 64 / 24, stage: stageHall({ hour: 5.95, released: false }),
+    cam: cam([{ p: [-12, 1.0, 8.2], l: [4, 7.0, -8], lens: 20 }, { p: [-12, 1.4, 8.2], l: [4, 6.0, -8], lens: 20 }]),
+    fx: { ...look('dawn', { ev: 1.0 }), dof: { focus: 4, fstop: 2.4 } },
+    notes: 'Low angle through the cell bars up toward the hall lamps before count. Text can sit lower third.',
   },
   {
     id: 'A0-03-first-light', dur: 64 / 24, stage: stageHall({ hour: 6.4, released: false }), hours: [6.4, 6.9],
-    cam: cam([{ p: [-14, 7.6, 7.6], l: [4, 1.0, -3], lens: 24 }, { p: [-12, 3.6, 8.2], l: [4, 1.2, -3], lens: 24 }]),
+    cam: cam([{ p: [-16.5, 6.4, 1], l: [8, 4.2, -2], lens: 22 }, { p: [-16.5, 4.2, 1], l: [8, 3.4, -2], lens: 22 }]),
     fx: { ...look('dawn', { ev: 1.0 }), dof: { focus: 18, fstop: 5 } },
-    notes: 'Slow crane down from the upper tier: grey light through the clerestory over the empty hall.',
+    notes: 'Slow crane down from the upper tier: grey light through the clerestory over the empty hall and the watch booth.',
   },
   {
     id: 'A0-04-to-the-bars', dur: 48 / 24, stage: stageHall({ hour: 6.9, released: false }),
@@ -54,9 +54,9 @@ export const shots = [
   // ---------------------------------------------------------------- A1 the block (384 frames)
   {
     id: 'A1-01-booth', dur: 48 / 24, stage: stageHall({ hour: 7.3 }), hours: [7.3, 7.6],
-    cam: cam([{ p: [7, 1.3, 6.5], l: [0, 1.6, 0], lens: 35 }, { p: [5.4, 1.3, 5.4], l: [0, 1.6, 0], lens: 35 }]),
-    fx: { ...look('dawn', { ev: 1.0 }), dof: { focus: 9, fstop: 2.8 } },
-    notes: 'The glass watch booth at the heart of the empty hall.',
+    cam: cam([{ p: [8.5, 1.9, 7.2], l: [0, 1.7, 0], lens: 35 }, { p: [6.4, 1.9, 6.0], l: [0, 1.7, 0], lens: 35 }]),
+    fx: { ...look('dawn', { ev: 1.0 }), dof: { focus: 10, fstop: 4.5 } },
+    notes: 'The glass watch booth at the heart of the empty hall, seen past cell bars.',
   },
   {
     id: 'A1-02-routine-board', dur: 48 / 24, stage: stageHall({ hour: 7.5, js: BOARD_FIX }),
@@ -96,8 +96,8 @@ export const shots = [
   },
   {
     id: 'A1-08-commissary-shelves', dur: 24 / 24, stage: stageCan({ hour: 7.3 }),
-    cam: cam([{ p: [38.4, 1.6, -9.6], l: [41.4, 1.9, -10.6], lens: 50 }, { p: [38.8, 1.6, -9.9], l: [41.4, 1.9, -10.6], lens: 50 }]),
-    fx: { ...look('warm', { ev: 1.0 }), dof: { focus: 3.2, fstop: 2 } },
+    cam: cam([{ p: [37.6, 1.6, -8.6], l: [41.4, 1.7, -11.2], lens: 35 }, { p: [38.0, 1.6, -8.9], l: [41.4, 1.7, -11.2], lens: 35 }]),
+    fx: { ...look('warm', { ev: 0.3 }), dof: { focus: 5, fstop: 2.8 } },
     notes: 'Shelves behind the commissary window.',
   },
   {
@@ -108,9 +108,9 @@ export const shots = [
   },
   {
     id: 'A1-10-lock-plate', dur: 16 / 24, stage: stageHall({ hour: 7.0, released: false }), releaseAt: 0.15,
-    cam: cam([{ p: [0.55, 1.12, -4.75], l: [1.5, 1.02, -5.43], lens: 50 }, { p: [0.75, 1.1, -4.8], l: [1.5, 1.02, -5.43], lens: 50 }]),
-    fx: { ...look('dawn', { ev: 0.8 }), dof: { focus: 1.2, fstop: 1.8 } },
-    notes: 'Lock plate of a cell door as it slides open (macro).',
+    cam: cam([{ p: [1.9, 1.35, -4.0], l: [1.5, 1.1, -5.43], lens: 35 }, { p: [1.7, 1.35, -4.2], l: [1.5, 1.1, -5.43], lens: 35 }]),
+    fx: { ...look('dawn', { ev: 1.3 }), dof: { focus: 1.6, fstop: 2.8 } },
+    notes: 'A cell door slides open on an empty bunk.',
   },
   {
     id: 'A1-11-cell-plate', dur: 16 / 24, stage: stageHall({ hour: 7.6 }),
