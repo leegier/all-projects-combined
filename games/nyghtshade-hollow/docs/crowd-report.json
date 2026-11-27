@@ -1,17 +1,17 @@
 {
- "generated": "2026-10-15T14:01:51.991Z",
+ "generated": "2026-11-18T05:20:18.888Z",
  "pass": 18,
  "fail": 0,
  "results": [
   {
    "name": "crowd: 45 residents (one per cell but the player's) + 2 kitchen hands, every pose baked",
    "ok": true,
-   "detail": "{\"on\":true,\"stats\":{\"residents\":45,\"staff\":2,\"bakes\":133,\"tris\":802187,\"bakeMs\":686.6999999992549,\"materials\":151},\"members\":47,\"npcs\":24}"
+   "detail": "{\"on\":true,\"stats\":{\"residents\":45,\"staff\":2,\"bakes\":133,\"tris\":802187,\"bakeMs\":439.20000000006985,\"materials\":151},\"members\":47,\"npcs\":24}"
   },
   {
    "name": "crowd: baked bodies are light (≤ 9k triangles on average) and share materials (< 400 in all)",
    "ok": true,
-   "detail": "{\"residents\":45,\"staff\":2,\"bakes\":133,\"tris\":802187,\"bakeMs\":686.6999999992549,\"materials\":151}"
+   "detail": "{\"residents\":45,\"staff\":2,\"bakes\":133,\"tris\":802187,\"bakeMs\":439.20000000006985,\"materials\":151}"
   },
   {
    "name": "count: all 45 residents stand at their cell doors and the sleeper NPCs step aside",

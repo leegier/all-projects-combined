@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-15T14:10:03.553Z",
+ "generated": "2026-11-18T05:20:53.953Z",
  "pass": 15,
  "fail": 0,
  "results": [
@@ -51,7 +51,7 @@
   {
    "name": "optimize --keep-*: nothing is collapsed when asked to keep everything",
    "ok": true,
-   "detail": "{\"input\":\"standin-mh-single.glb\",\"output\":\"kept.glb\",\"ms\":93,\"bytes\":{\"in\":328984,\"out\":292868},\"before\":{\"joints\":[46,46,46,46,46,46,46,46,46],\"tris\":8318,\"textureMB\":0,\"warnings\":[]},\"after\":{\"joints\":[46],\"tris\":8318,\"textureMB\":0,\"usable\":[true],\"warnings\":[]},\"options\":{\"tex\":1024,\"format\":\"webp\",\"tris\":0,\"keepFace\":true,\"keepFingers\":true,\"keepTwist\":true,\"keepMorphs\":false,\"meshopt\":false,\"scale\":1}}"
+   "detail": "{\"input\":\"standin-mh-single.glb\",\"output\":\"kept.glb\",\"ms\":30,\"bytes\":{\"in\":328984,\"out\":292868},\"before\":{\"joints\":[46,46,46,46,46,46,46,46,46],\"tris\":8318,\"textureMB\":0,\"warnings\":[]},\"after\":{\"joints\":[46],\"tris\":8318,\"textureMB\":0,\"usable\":[true],\"warnings\":[]},\"options\":{\"tex\":1024,\"format\":\"webp\",\"tris\":0,\"keepFace\":true,\"keepFingers\":true,\"keepTwist\":true,\"keepMorphs\":false,\"meshopt\":false,\"scale\":1}}"
   },
   {
    "name": "game: the raw split export loads and its rig is recognised, but the face stays behind when the head moves (why the merge exists)",

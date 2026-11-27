@@ -1,17 +1,17 @@
 {
- "generated": "2026-10-15T13:28:37.861Z",
+ "generated": "2026-11-18T05:19:15.793Z",
  "pass": 56,
  "fail": 0,
  "results": [
   {
    "name": "library: all four stand-in files load, none fail",
    "ok": true,
-   "detail": "{\"status\":\"ready\",\"ids\":[\"standin-mh-a\",\"standin-mh-b\",\"standin-mx-a\",\"standin-mx-b\"],\"failed\":[],\"tpl\":[{\"id\":\"standin-mx-a\",\"rig\":\"mixamo\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":25},{\"id\":\"standin-mh-a\",\"rig\":\"metahuman\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":46},{\"id\":\"standin-mh-b\",\"rig\":\"metahuman\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":46},{\"id\":\"standin-mx-b\",\"rig\":\"mixamo\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":25}]}"
+   "detail": "{\"status\":\"ready\",\"ids\":[\"standin-mh-a\",\"standin-mh-b\",\"standin-mx-a\",\"standin-mx-b\"],\"failed\":[],\"tpl\":[{\"id\":\"standin-mh-a\",\"rig\":\"metahuman\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":46},{\"id\":\"standin-mh-b\",\"rig\":\"metahuman\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":46},{\"id\":\"standin-mx-a\",\"rig\":\"mixamo\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":25},{\"id\":\"standin-mx-b\",\"rig\":\"mixamo\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":25}]}"
   },
   {
    "name": "library: MetaHuman- and Mixamo-style skeletons recognised and usable",
    "ok": true,
-   "detail": "[{\"id\":\"standin-mx-a\",\"rig\":\"mixamo\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":25},{\"id\":\"standin-mh-a\",\"rig\":\"metahuman\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":46},{\"id\":\"standin-mh-b\",\"rig\":\"metahuman\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":46},{\"id\":\"standin-mx-b\",\"rig\":\"mixamo\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":25}]"
+   "detail": "[{\"id\":\"standin-mh-a\",\"rig\":\"metahuman\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":46},{\"id\":\"standin-mh-b\",\"rig\":\"metahuman\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":46},{\"id\":\"standin-mx-a\",\"rig\":\"mixamo\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":25},{\"id\":\"standin-mx-b\",\"rig\":\"mixamo\",\"usable\":true,\"missing\":[],\"tris\":8318,\"bones\":25}]"
   },
   {
    "name": "NPCs: every cast member got a glTF body",
@@ -276,7 +276,7 @@
   {
    "name": "embedded build: manifest, characters and their crowd variants live inside the one HTML file and are used without any network fetch",
    "ok": true,
-   "detail": "{\"r\":{\"status\":\"ready\",\"ids\":[\"full-mx\",\"full-mh\",\"full-mh#crowd\",\"full-mx#crowd\"],\"gltf\":24,\"all\":24},\"log\":\"built src/main.js 1654 KB, 4 character file(s) embedded (1.2 MB)\"}"
+   "detail": "{\"r\":{\"status\":\"ready\",\"ids\":[\"full-mx\",\"full-mh\",\"full-mh#crowd\",\"full-mx#crowd\"],\"gltf\":24,\"all\":24},\"log\":\"built src/main.js 1687 KB, 4 character file(s) embedded (1.2 MB)\"}"
   },
   {
    "name": "determinism: bot route ends in the identical state with procedural and with glTF bodies",
